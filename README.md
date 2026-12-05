@@ -36,11 +36,11 @@ Robust findings for ParT, H→bb̄ vs QCD. Each reproduces in the replica within
 1. **The classifier reads displaced tracks.**
    - In H→bb̄ jets the CLS attention per displaced track (|d0|/σ > 3) is 1.65× [1.64, 1.66] its population share. In QCD it is 1.15×.
    - In a within-jet regression, "is displaced" is the largest predictor of CLS attention (+0.57 ± 0.01).
-2. **Displacement is causally necessary and specific.** Removing displaced tracks as attention keys costs ΔAUC −0.024 [−0.026, −0.023], and R99 drops to 1/20. Removing the same number of pT-matched prompt tracks costs −0.0005.
+2. **Displaced-labelled attention keys affect performance.** Removing them costs ΔAUC −0.024 [−0.026, −0.023] in the baseline, versus −0.0005 for pT-matched prompt keys. A later negative control without impact-parameter inputs also shows a large effect, so this knockout **does not isolate displacement information**.
 3. **The information stays on the displaced tokens.** Zeroing their impact parameters collapses log p(Hbb)/p(QCD) from 7.3 to 0.1. Restoring only the displaced tokens' residual stream at the CLS input recovers 80% of that gap.
 4. **ψ(U) dominates the attention logits, but QK groups displaced tracks.**
    - The interaction bias ψ(U) accounts for 66–88% of attention-logit variance.
-   - The displaced→displaced ("secondary-vertex-like") attention is produced by the QK content term: enrichment 3.0 with QK alone vs 1.7 with ψ(U) alone; permutation null ≤ 1.6. The top head is L6.h4 at 3.35, and 3.31 in the replica.
+   - The displaced→displaced ("secondary-vertex-like") attention is stronger with QK content alone (3.0) than with ψ(U) alone (1.7); permutation null ≤ 1.6. The top head is L6.h4 at 3.35, and 3.31 in the replica. This comparison does not prove that the head reads d0/dz.
 5. **The model builds neighbourhood features.** "A displaced track within ΔR < 0.4" becomes linearly decodable after one block: probe AUC 0.88–0.93, vs 0.74–0.77 for a random-init network.
 6. **GDS-ParT uses a different route.** It spreads displacement information to the other particles early: restoring only the other particles recovers 94% at the CLS input, vs 69% for ParT. It also relies more on ψ(U): removing it costs ΔAUC −0.036, vs −0.008 for ParT.
 
@@ -91,6 +91,27 @@ left unchanged when a prompt-mean reference does not exist. Kinematics-only
 does not accept impact-parameter features, so it has no corruption result.
 These controls use a smaller sample, but the first 300 jets in `*_120.root`
 overlap the Kaggle main sample; they are not an independent replication.
+
+For a same-jet PID/charge-exact kinematic match, separate d0/dz corruption
+and paired impact-parameter swaps on the next validation file:
+
+```powershell
+# fetch val_data\HToBB_121.root and val_data\ZJetsToNuNu_121.root from
+# suryatrainer/jetclass-val; keep the _120 files above for --file_index 1
+kaggle datasets download -d suryatrainer/jetclass-val -f val_data/HToBB_121.root `
+    -p data\JetClass\val --unzip
+kaggle datasets download -d suryatrainer/jetclass-val -f val_data/ZJetsToNuNu_121.root `
+    -p data\JetClass\val --unzip
+python scripts\run_independent_controls.py --ckpt checkpoints\ParT_full.pt `
+    --kin_ckpt checkpoints\ParT_kin.pt --data_dir data\JetClass\val `
+    --file_index 1 --n_per_class 300 --out results\independent_controls
+```
+
+The measured [matched-control report](results/independent_controls/REPORT.md)
+and [JSON](results/independent_controls/results.json) distinguish the
+matched subset from all selected tracks. These `_121` entries do not overlap
+the preceding `_120` focused controls, but do overlap the earlier Kaggle
+replica, so this is not a new independent model replication.
 
 ### Kaggle (heavy runs)
 

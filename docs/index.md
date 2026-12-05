@@ -45,11 +45,22 @@ Its L6.h4 attention pattern differs from ParT_full, but other heads still
 prefer labelled displaced tracks. See the [measured control report](https://github.com/Avinashistoocool/ParT-Interpretability/blob/avinashistoocool-interpretability-robustness/results/robustness_val/REPORT.md)
 and [JSON](https://github.com/Avinashistoocool/ParT-Interpretability/blob/avinashistoocool-interpretability-robustness/results/robustness_val/results.json).
 
+On the next validation file, a stricter same-jet PID/charge and
+kinematics match retains 1,567/2,786 labelled displaced tracks. Removing
+their attention keys instead of matched prompt keys changes AUC by -0.00259
+for ParT_full **and -0.00422 for ParT_kin**, which cannot read impact
+parameters. Direct d0/dz substitution on matched tracks changes ParT_full
+AUC by -0.00260; swapping all four impact-parameter/value-error features
+between matched pairs changes it by only -0.00040. The evidence supports
+model sensitivity to those inputs, not an isolated displaced-track attention
+circuit. The `_121` file is disjoint from the preceding `_120` control but
+overlaps the earlier Kaggle replica; see the [matched-control report](https://github.com/Avinashistoocool/ParT-Interpretability/blob/avinashistoocool-interpretability-robustness/results/independent_controls/REPORT.md).
+
 ## Reproduce and extend
 
 The [README](https://github.com/Avinashistoocool/ParT-Interpretability#usage)
 documents installation, checkpoints, data preparation, tests, and the original
 analysis command. The [plan](PLAN.html) separates completed main/replica runs and the smaller
-sensitivity checks from remaining independent-file, corruption and circuit
-checks. The new control subset overlaps the main sample, so it is not an
-independent replication.
+sensitivity checks from remaining disjoint-sample, matching and circuit
+checks. The control subsets overlap existing baseline/replica samples, so
+they are not independent replications.

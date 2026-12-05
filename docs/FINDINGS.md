@@ -167,9 +167,36 @@ do not isolate dz or establish that replacements are in-distribution.
 All control intervals are 68% jet-bootstrap intervals (100 resamples);
 sample overlap and choice of corruption are not included.
 
+## Same-jet kinematic matching on the next validation file
+
+The [new report](../results/independent_controls/REPORT.md) and
+[JSON](../results/independent_controls/results.json) use 300 Hbb and 300
+QCD jets in `*_121.root`, disjoint from the preceding `*_120.root`
+sensitivity subset but overlapping the pre-existing `_121` Kaggle
+replica. One-to-one, PID/charge-exact within-jet matching on eight
+standardized kinematic features with a two-unit distance caliper pairs
+1,567 of 2,786 labelled displaced tracks (56.2%). ParT_full matched
+displaced-minus-matched-prompt key-knockout AUC contrast is -0.00259
+[-0.00334, -0.00132], while the d0/dz-free `ParT_kin` contrast is
+**-0.00422 [-0.00576, -0.00210]**. Even this stricter negative control
+does not identify impact-parameter-specific attention.
+
+On the *matched subset* of ParT_full, zeroing d0 alone changes AUC by
+-0.00116; dz alone -0.00008 (interval includes zero); both -0.00346;
+replacing d0/dz with matched prompt donor values -0.00260. Swapping all
+four d0/d0err/dz/dzerr features between pairs changes AUC by only
+-0.00040. Zeroing d0/dz on **all** selected tracks changes AUC by
+-0.02157 on these files. The different coverage and corruptions prevent
+equating the matched and all-track effects; zeroing and donor substitution
+are potentially off-distribution. Direct feature interventions show a
+model dependence on impact-parameter inputs, but neither a unique
+displacement-key mechanism nor a specific attention circuit has been
+isolated. Results are exploratory and bootstrap intervals cover only
+jet resampling.
+
 ## Next checks
 
 1. Select heads on the main sample and score them on the replica, for the head ablation and the circuit claim.
-2. Replicate threshold and `ParT_kin` controls on non-overlapping validation files; interpret the non-vanishing negative-control knockouts.
-3. Run dz-only corruption and resample impact parameters from comparable prompt tracks; compare kinematic-matched interventions before attributing the effect to displacement.
-5. Do path patching from L6.h4 / L2.h4 into C0.7 / C0.1 to test a two-step circuit.
+2. Pre-register checks on a test file disjoint from both `_120` and `_121` baseline/replica work and quantify sensitivity to the matching caliper, track quality, and spatial neighbourhood.
+3. Test impact-parameter counterfactuals that preserve conditional feature relationships, including the value/error pairing and multiple model-training seeds, before attributing the effect to displacement.
+4. Do path patching from L6.h4 / L2.h4 into C0.7 / C0.1 to test a two-step circuit.

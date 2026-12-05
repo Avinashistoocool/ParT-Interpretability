@@ -70,8 +70,11 @@ CFF7FED8490A3BA2C3A971A3017D2D7922C4E39E854432AAD04D5FFE241FBC60
 A123C697EB0F942D7CECB7D5E8892B21B77B3B2D37C93120ED4F78C76E456C97
 ```
 
-**Remaining controls.** Use a non-overlapping file/seed to check whether
-these trends replicate; add dz-only and prompt-track-resampled corruption;
-test the joint dependence on d0/dz and constituent kinematics. The saved
+**Follow-up.** Dz-only and matched prompt-donor interventions have now been
+measured on a different file in the
+[matched-control report](../independent_controls/REPORT.md). It is disjoint
+from this `_120` subset but overlaps the pre-existing `_121` replica.
+Independent test-file and training-seed replication, plus value/error-aware
+conditional counterfactuals, remain. The saved
 200k-jet main and independent 40k-jet replica findings remain documented
 separately in [`docs/FINDINGS.md`](../../docs/FINDINGS.md).
