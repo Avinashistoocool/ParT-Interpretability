@@ -15,3 +15,12 @@ paper/*.pdf
 results/*.out
 results/*.err
 results/**/*.tgz
+kmng/private/
+kmng/**/private/
+kmng/**/*-private.*
+*.root
+*.pt
+*.npz
+*.npy
+*.ckpt
+*.pth

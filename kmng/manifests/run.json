@@ -1,0 +1,22 @@
+{
+  "result_sha256": "81f64de49cabb20ef3a59e96f72e8a1fade1cf2a7f5adeb7c3b145eeef28c913",
+  "selection_sha256": "4a0d7e2781bcb730bb528bb3ed709395d7d613eb065c43494a31c6cfd6dd3b82",
+  "protocol_sha256": "4f6f6f27d45d2af1c8df66d0d4de546aefea65c1bac80c9a4d561a5e1e4897e2",
+  "environment": {
+    "weaver-core": "0.4.17",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "scipy": "1.17.1",
+    "uproot": "5.7.5",
+    "awkward": "2.10.0"
+  },
+  "device": "cuda",
+  "masks": "production valid-key masks",
+  "script_sha256": "0fcbf4f01b5b2ecdd06bb063ef98a11ce30a71b9113fc46f17dd5303e351b105",
+  "gate_sha256": "2428de7ad333d4d67fc99911e9a1a87dbffdd41c49bcd71d9e4aa7a779bc212f",
+  "gate_script_sha256": "4e9a29314c1c1d56ff6e05aadfd4acbe84c84daa6561dff94e9a8850cc90eb15",
+  "checkpoint_audit_sha256": "b7bc266f8e35fea5057eb6a6453e3cf70fe322983301dacea244e35fa79f50d7",
+  "production_commit": "cbf55f2e35e4341578cf66aeac1153957f8e6c2b",
+  "hash_scope": "historical private inputs/outputs and historical script bytes; not adapted package scripts",
+  "released_checkpoint_sha256": "61e752f80d7c237d4b18b97705df416a8518dd9e3d5a78a8bbdeebadd787fec0"
+}

@@ -1,0 +1,23 @@
+{
+  "README.md": "5e1a8c88c00fe06fdec1357e104306f437e7339bd5222172742ca7812a173f7c",
+  "__init__.py": "dd1fae75e42412fdfca135235d061b9f024e294c6496aee37816e26b6e87d40a",
+  "__main__.py": "5d1a8a3e246d692d34992d54671d51b202bd78bf8f42b648ce71842eee48727c",
+  "build_artifacts.py": "fd3370c7a660202a42709c520462f19d8fadc0fb5834ae3d88fac828af9b02d3",
+  "epoch50.py": "7c3b79976eeb40fe42014c4367299e623469c03bc27b9f89a859f529c232549f",
+  "figures/FINDINGS.md": "7ce2e2edad5c131f3283ba880981daabc4b6cf2b5d6a47cfa8522986f703d8b8",
+  "figures/README.md": "c7c047517a5aed630e8358d7ac3a9350a387595bd278ae129d9726bd9fccca3c",
+  "figures/aggregate.json": "b1074afd0e791456c23273fee53657161e63508048c9cb6d8988605b4b8088f9",
+  "figures/gate.json": "51777d3ab3583fc1caf9b71f52fd7e48763d0cd591ce08c8f43000e2b05d98d0",
+  "figures/summary.json": "0e47a8073f8a84d2faa1880dd8939da0b2d1773570174f6a5ab11b5cec6d1193",
+  "gate.py": "dbf8e060db1b19c0e92d8cc525c68061cd02c8e013f5c42eea0d0c39942cfee9",
+  "hashes.py": "4ae4026a00e8af58b2aeb885961c56a508cf3f72db0a103cd5a28ffd0d7beea0",
+  "manifests/README.md": "b1560c2b2f72a4f78fdd75fd1387f76053bc8cc1ecd364246e009747a30735ef",
+  "manifests/checkpoints.json": "306894afd38fdf68d7f93fda62e62c27ef0e4dd53c93e82179a86c4f00c54f5a",
+  "manifests/run.json": "ae33703021a807a2c52ebc202d52e94566d2cfdb7bb27e3e99befe8d3f4ddd3f",
+  "manifests/selection.json": "a4bb83d47eb04ca9e452b099ee8a754fc77695c7aedefb16d1ee4f76e03e8232",
+  "privacy.py": "fcfd121d9589aef21f7dbc0435f9acdea5d38de31a426a253f3fce8d5ba1fc88",
+  "protocol.md": "4f6f6f27d45d2af1c8df66d0d4de546aefea65c1bac80c9a4d561a5e1e4897e2",
+  "requirements.txt": "53b4f956fb47144069078070aaa84c1c40922fab3bfb902180ecb772c4e7c48c",
+  "source.py": "d085fa6ba177cdd6b24d93ffe2121ed8038ce9932e2921dd2346850d3e791dd7",
+  "verify.py": "726a88f3443cab84e85f4b86527e49d96e15b0f8694201e7145af4c8b41b8c56"
+}

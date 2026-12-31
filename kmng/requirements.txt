@@ -1,0 +1,11 @@
+# Versions recorded by the historical CUDA run; CPU/CUDA wheel selection is external.
+weaver-core==0.4.17
+torch==2.11.0
+numpy==2.5.5
+scipy==1.17.1
+uproot==5.7.5
+awkward==2.10.0
+# Imported by source loader; exact historical versions were not recorded.
+matplotlib>=3.7
+Pillow>=9
+pytest>=8

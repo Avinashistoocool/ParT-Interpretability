@@ -1,0 +1,110 @@
+{
+  "production_commit": "cbf55f2e35e4341578cf66aeac1153957f8e6c2b",
+  "history_stream_match": true,
+  "runs": {
+    "part-s11": {
+      "model_sha256": "e127ae66c45d5263c6301d02c25142ce6e729c64ce4be097d77ac761a99064b3",
+      "resume_sha256": "9368b42379990d2c2438fd53f515b246b44f5c7b738b1abbb3076d76ddb193e7",
+      "epoch": 50,
+      "total_updates": 999586,
+      "conditions": {
+        "arm": "part",
+        "seed": 11,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "6c10be384d76a359cab8998f66ed66d7a166e7518768e447af73f0fc7e0c6443",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    },
+    "part-s23": {
+      "model_sha256": "3ca3ead857ddaa34178013d95810a0f4de508c83e73dba35f21661a77781395f",
+      "resume_sha256": "ed59526fc6a4de4e646a751e6a6bfdb4e2597c61bbb769cb7764c86fca9622d9",
+      "epoch": 50,
+      "total_updates": 999584,
+      "conditions": {
+        "arm": "part",
+        "seed": 23,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "6c10be384d76a359cab8998f66ed66d7a166e7518768e447af73f0fc7e0c6443",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    },
+    "part-s37": {
+      "model_sha256": "9493d5b498287240d36437bc970df88ed8040121a0c2a5f206a127f8d69ae0c9",
+      "resume_sha256": "4d97821d1a4bf56b27813692a6af7f930b5f9b31093917454911f3104ace29e9",
+      "epoch": 50,
+      "total_updates": 999564,
+      "conditions": {
+        "arm": "part",
+        "seed": 37,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "6c10be384d76a359cab8998f66ed66d7a166e7518768e447af73f0fc7e0c6443",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    },
+    "gds-v3-s11": {
+      "model_sha256": "bc122ff0bbecf1dd27d797999b74256a69dee3cb0e3cbcd3e3e1774d46a7678b",
+      "resume_sha256": "352bad00373bd8da8ae74de57a02677f1143b3ae50ae3ff826b4f72fe394d656",
+      "epoch": 50,
+      "total_updates": 999572,
+      "conditions": {
+        "arm": "gds-v3",
+        "seed": 11,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "f67bfbd07eb3b19c7c5c771807bc38b3fce59dc6e7a8cf6d50537061d6d92e3c",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    },
+    "gds-v3-s23": {
+      "model_sha256": "dab822cdad9745cc3b59ff3924ad5ca864afa7b056573f7977343246b859ca58",
+      "resume_sha256": "ee2ffc103f143887b6384181e82567ef89095cb81d66fe1433918d13670ada2c",
+      "epoch": 50,
+      "total_updates": 999615,
+      "conditions": {
+        "arm": "gds-v3",
+        "seed": 23,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "f67bfbd07eb3b19c7c5c771807bc38b3fce59dc6e7a8cf6d50537061d6d92e3c",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    },
+    "gds-v3-s37": {
+      "model_sha256": "0526e20d295a0d3b3dd80b17af396bf759065aff2277d52c6290800c006f4c87",
+      "resume_sha256": "b08a5b51e5f6fd556627fa927c13600d79dbff3aee96c74b2ece8be5ce5b63b6",
+      "epoch": 50,
+      "total_updates": 999545,
+      "conditions": {
+        "arm": "gds-v3",
+        "seed": 37,
+        "epochs": 50,
+        "batch_size": 512,
+        "ema": false,
+        "held_out_test": false,
+        "weaver_core": "0.4.17",
+        "network_sha256": "f67bfbd07eb3b19c7c5c771807bc38b3fce59dc6e7a8cf6d50537061d6d92e3c",
+        "data_config_sha256": "1e57458fa6997ae36666797b506acfa24aa2947fad5ae1b19b2c3d7fabdc22d2"
+      }
+    }
+  },
+  "policy": "authorized custodian only; not included",
+  "warning": "Strict frozen-architecture load and independent shard identity are still required."
+}

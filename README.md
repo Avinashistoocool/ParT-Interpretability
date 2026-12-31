@@ -62,6 +62,10 @@ results/             Kaggle results (results.json, figures, logs) + REPORT_kaggl
 docs/FINDINGS.md     findings with uncertainties, robust vs null
 ```
 
+## KMNG epoch-50 reproducibility
+
+See [kmng/README.md](kmng/README.md) for the runnable evaluator, aggregate figure data, authenticated manifests and reviewer-access policy. It excludes raw checkpoints, data, event identities and per-query arrays. The package includes a deterministic synthetic CLI and focused tests; real reruns require independent authorization. The [stronger-baseline report](results/kmng_stronger_baseline/stronger-report.md) and [editable research manuscripts and PDFs](docs/research/README.md) are included separately.
+
 ## Usage
 
 ```powershell

@@ -1,0 +1,90 @@
+{
+  "selection_sha256": "4a0d7e2781bcb730bb528bb3ed709395d7d613eb065c43494a31c6cfd6dd3b82",
+  "protocol_sha256": "4f6f6f27d45d2af1c8df66d0d4de546aefea65c1bac80c9a4d561a5e1e4897e2",
+  "selection_policy": "private exact shard/entry/slot rows; never shipped",
+  "query_jets": 2000,
+  "reference_banks": 3,
+  "jets_per_reference_bank": 2000,
+  "jets_per_class_per_split": 200,
+  "classes": 10,
+  "distinct_source_keys": 8000,
+  "discovery_exclusion_keys": 2256,
+  "discovery_exclusion_sha256": "93e401b6833d72f7ce908e8a8961395055879ff717e8da7c0550caef3f75629b",
+  "intersection": 0,
+  "validation": "_120 entry-disjoint fallback; not shard-disjoint",
+  "source_audit_sha256": "d0c64410791d6f4466fff9d90ec2ecd66e2e8dedd5975f84948775d674fae1fd",
+  "shards": [
+    {
+      "name": "ZJetsToNuNu_120.root",
+      "entries": 100000,
+      "bytes": 137838652,
+      "sha256": "8c507379e286af15ba410b88448d0cf626d1888542190c6b1df31a9113c53fea",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "HToBB_120.root",
+      "entries": 100000,
+      "bytes": 161126118,
+      "sha256": "cff7fed8490a3ba2c3a971a3017d2d7922c4e39e854432aad04d5ffe241fbc60",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "HToCC_120.root",
+      "entries": 100000,
+      "bytes": 148694476,
+      "sha256": "4a2ddd9567e963925ce57974c4bcb07c9a29068fb9e2f9bde1f815b1fc5ac6d1",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "HToGG_120.root",
+      "entries": 100000,
+      "bytes": 210321643,
+      "sha256": "b23850e724a2bde388e9ff09ac6ce2e14e432205b39ad64bdf0d0225b9663fb8",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "HToWW4Q_120.root",
+      "entries": 100000,
+      "bytes": 183031642,
+      "sha256": "9ed16c59719b531c24a714ae0465fa00f8e87aa2a1555d0df7cacc7368678f36",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "HToWW2Q1L_120.root",
+      "entries": 100000,
+      "bytes": 114044238,
+      "sha256": "0cdddf82899a33da23a93e6c2bd7dcac722f3dd0ae347ff1cb5b3ec02c50c0cb",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "ZToQQ_120.root",
+      "entries": 100000,
+      "bytes": 132964435,
+      "sha256": "c69730d837a83757e89797db27da3a266ec66acd2fa23032385f59c5c24b1423",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "WToQQ_120.root",
+      "entries": 100000,
+      "bytes": 127375720,
+      "sha256": "e7bb52526138a302d64f8fe45ebbaf506ae6b5dace445a5f7677d8fcda0be937",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "TTBar_120.root",
+      "entries": 100000,
+      "bytes": 191586226,
+      "sha256": "9516493a6a6d0e73bfb2cc18708223a17e020713106edb43b6a3a0d1787cfa53",
+      "verified_discovery_jets": 200
+    },
+    {
+      "name": "TTBarLep_120.root",
+      "entries": 100000,
+      "bytes": 111837683,
+      "sha256": "1bbbf0907a6b36650aee9c0032d5611c62515148605ec1b1bd4872afea78d44c",
+      "verified_discovery_jets": 200
+    }
+  ],
+  "discovery_mapping_sha256": "072f9a1c193bcad0320c442778f6658bdf0333708110987228af27e9bf373a75",
+  "discovery_keys_sha256": "21fa0140a1058b258d968624bfb4f159c45b929b55ec48642b9d21c12b22b86c"
+}
